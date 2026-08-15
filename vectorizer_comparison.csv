@@ -1,0 +1,4 @@
+Method,Accuracy
+Bag of Words,0.7465625
+BoW Unigrams + Bigrams,0.65875
+TF-IDF,0.6271875
